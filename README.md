@@ -29,7 +29,7 @@ python main.py          # rebuilds the 5-5-25 outputs from the committed CSV
 
 ## Limits
 
-- **Convenience sample.** People chose to take the quiz, mostly through the authors' own networks. It doesn't represent either population.
+- **Convenience sample.** People chose to take the quiz, so it doesn't represent either population.
 - **"Europeans" is mostly Austrians**: 26 of 53 European respondents. Results say more about Austria than about Europe.
 - Small groups: 55 Americans, 53 Europeans, 13 others or unstated.
 - Each participant answered 20 random questions per region, so each state or country has few answers and per-place rates are noisy.
