@@ -2,7 +2,7 @@
 
 **Question:** do Americans or Europeans know each other's geography better?
 
-**Answer (5 May 2025 pull, 121 responses):** in this sample, Americans know European geography far better than Europeans know U.S. geography. Americans got 13.9 of 20 European countries right on average; Europeans got 6.3 of 20 U.S. states right (Welch's t ≈ 7.3). Both groups scored well on their own region (Americans 18.0 of 20 on U.S. states, Europeans 17.2 of 20 on European countries).
+**Answer (5 May 2025 pull, 121 responses):** in this sample, Americans know European geography far better than Europeans know U.S. geography. On average Americans named 13.9 of 20 European countries right, Europeans 6.3 of 20 U.S. states (Welch's t ≈ 7.3). Both did well on their own region (Americans 18.0 of 20 on U.S. states, Europeans 17.2 of 20 on European countries).
 
 This repo is the analysis half of the project. The survey itself is [Geography-Quiz](https://github.com/sea5000/Geography-Quiz), live at [quiz.spencer-anderson.com](https://quiz.spencer-anderson.com).
 
@@ -32,7 +32,7 @@ python main.py          # rebuilds the 5-5-25 outputs from the committed CSV
 - **Convenience sample.** People chose to take the quiz, so it doesn't represent either population.
 - **"Europeans" is mostly Austrians** (26 of 53), so the results say more about Austria than Europe.
 - Small groups: 55 Americans, 53 Europeans, 13 others or unstated.
-- Each person got 20 random places per region, so each place has few answers and its rate is noisy.
+- Each person got 20 random places per region, so each place has few answers and a noisy rate.
 
 ## Data
 
