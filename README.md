@@ -16,7 +16,7 @@ Outputs per data pull (dated folders `4-4-25`, `11-4-25`, `24-4-25`, `5-5-25`):
 
 - **Correctness maps**: share of correct answers per U.S. state and European country, split by respondent group (U.S., Europe, combined, Austria only).
 - **PCA + k-means**: answers are standardized, reduced to two components, and clustered (k = 8) to show which places people get right or wrong together.
-- CSV tables behind every map, so the figures can be checked.
+- The CSV tables behind every map.
 
 ## Run it
 
@@ -30,9 +30,9 @@ python main.py          # rebuilds the 5-5-25 outputs from the committed CSV
 ## Limits
 
 - **Convenience sample.** People chose to take the quiz, so it doesn't represent either population.
-- **"Europeans" is mostly Austrians**: 26 of 53 European respondents. Results say more about Austria than about Europe.
+- **"Europeans" is mostly Austrians** (26 of 53), so the results say more about Austria than Europe.
 - Small groups: 55 Americans, 53 Europeans, 13 others or unstated.
-- Each participant answered 20 random questions per region, so each state or country has few answers and per-place rates are noisy.
+- Each person got 20 random places per region, so each place has few answers and its rate is noisy.
 
 ## Data
 
