@@ -33,6 +33,7 @@ Pulling fresh data (`geoPull_Script.py`) needs a Firebase service-account key, w
 - **"Europeans" is mostly Austrians** (26 of 53), so the results say more about Austria than Europe.
 - Small groups: 55 Americans, 53 Europeans, 13 others or unstated.
 - Each person got 20 random places per region, so per-place rates rest on few answers and are noisy.
+- **The PCA holds little.** Right answers dominate the counts, so two components keep only about 8% of the variation. On wrong answers only it's 22% (Europe) and 27% (U.S.), still a minority, since most places were mixed up with just one or two neighbors. The [portfolio page](https://about.spencer-anderson.com/projects/geo-quiz.html) shows both that PCA and a map of which places got confused.
 
 ## Data
 
